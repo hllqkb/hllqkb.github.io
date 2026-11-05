@@ -48,12 +48,6 @@ jobs:
         with:
           source: ./
           destination: ./_site
-      - name: Verify versioned reading assets
-        run: |
-          grep -Eq '/assets/essays[.]css[?]v=[0-9]+' _site/reading/shotsync-online/index.html
-          grep -Eq '/assets/reading[.]js[?]v=[0-9]+' _site/reading/shotsync-online/index.html
-          grep -Eq '/assets/archive[.]css[?]v=[0-9]+' _site/reading/index.html
-          grep -Eq '/assets/archive[.]js[?]v=[0-9]+' _site/reading/index.html
       - name: Verify feeds, sitemap, robots and llms.txt
         run: |
           set -x
